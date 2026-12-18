@@ -160,7 +160,11 @@
       }
       submit.disabled = true;
       formStatus.textContent = "Sending your greeting...";
-      wishesApi.add({ name: name, message: message }).then(function () {
+      var minDelay = new Promise(function (resolve) { setTimeout(resolve, 2500); });
+      Promise.all([
+        wishesApi.add({ name: name, message: message }),
+        minDelay
+      ]).then(function () {
         window.location.href = "index.html";
       }).catch(function (error) {
         console.error("Could not submit greeting:", error);

@@ -49,9 +49,12 @@ describe("Christmas Greetings Tree server", () => {
 
     const homeHtml = await homeRes.text();
     const wishHtml = await wishRes.text();
+    const appJs = await jsRes.text();
     assert.match(homeHtml, /Christmas Greetings Tree/);
     assert.match(homeHtml, /window\.LOCAL_INITIAL_GREETINGS = \[\];/);
     assert.match(wishHtml, /Leave a little magic/);
+    assert.match(appJs, /Sending your greeting\.\.\./);
+    assert.match(appJs, /setTimeout\(resolve,\s*2500\)/);
   });
 
   it("creates, lists, updates, and persists greetings across restarts", async () => {
