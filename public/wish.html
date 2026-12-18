@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b19">
+  <title>Leave a Greeting | Share the Joy</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="form-page">
+  <div class="snow" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-icon">✳</span> SHARE THE JOY <span class="brand-year">/ A LITTLE HOLIDAY MAGIC</span></a>
+    <a class="top-link" href="index.html">See the tree <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="form-main">
+    <section class="form-intro">
+      <p class="eyebrow"><span class="spark">✳</span> A LITTLE HOLIDAY MAGIC</p>
+      <h1>A warm greeting.<br><em>A lot of joy.</em></h1>
+      <p>Share a kind word, a happy thought, or a festive greeting. It’ll find a home on our Christmas tree.</p>
+      <div class="form-illustration" aria-hidden="true"><span>✳</span><span>✦</span><span>✳</span><div class="big-bauble"><i></i>✦</div></div>
+      <p class="form-note">A LITTLE KINDNESS GOES A LONG WAY <span>✦</span></p>
+    </section>
+    <section class="form-card" aria-labelledby="form-title">
+      <p class="eyebrow">FROM YOU, TO EVERYONE</p>
+      <h2 id="form-title">Leave a little magic</h2>
+      <p class="form-description">Your greeting will appear as a sealed ornament on the tree, ready to be opened.</p>
+      <form id="wish-form" method="post">
+        <label for="name">YOUR NAME <span>REQUIRED</span></label>
+        <input id="name" name="name" maxlength="60" required autocomplete="name" placeholder="What should we call you?">
+        <label for="message">YOUR GREETING <span>REQUIRED</span></label>
+        <textarea id="message" name="message" maxlength="280" required rows="5" placeholder="Write something from the heart..."></textarea>
+        <div class="character-count"><span>Share only what you’re comfortable making public.</span><span><b id="characters">0</b> / 280</span></div>
+        <button id="submit-wish" class="primary-button" type="submit" disabled>Hang my greeting <span aria-hidden="true">↗</span></button>
+      </form>
+      <p id="form-status" class="form-status" role="status" aria-live="polite">Preparing the form...</p>
+      <p class="form-footnote">✳ &nbsp; MADE WITH A LITTLE HOLIDAY MAGIC</p>
+    </section>
+  </main>
+  <footer class="footer"><span>MADE FOR SHARING THE JOY</span><span id="connection" role="status" aria-live="polite">CONNECTING...</span><span>HAPPY HOLIDAYS <span class="footer-star">✳</span></span></footer>
+  <script src="/app.js"></script>
+</body>
+</html>

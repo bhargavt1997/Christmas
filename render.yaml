@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: christmas-greetings-tree
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      # If you attach a Render Persistent Disk mounted at /var/data, uncomment:
+      # - key: DATA_FILE
+      #   value: /var/data/greetings.json
